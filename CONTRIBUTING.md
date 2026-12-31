@@ -1,36 +1,39 @@
 # Contributing
-Changes and improvements are more than welcome! Feel free to fork and open a pull request.
 
-Please follow the guidelines to have a bigger chance of your contribution being merged.
+## Bug reports
 
-## Contribution Guidelines
+- GitHub Issues in English only.
+- Please check for duplicate issues on GitHub, as they waste the developers' time.
+- Separate issues and feature requests. Don't put everything in the same issue.
+- If you made a mistake in your bug report, please use GitHub's edit feature
+  to correct the wrong detail, instead of closing the old issue and opening a
+  new one.
 
-### How to make changes
- - To make changes:
-   - Fork this repository. On your new repository, make a new branch and then make you changes there.
-   - Open up a pull request that merges your new branch that you made changes on to the master branch. <!-- Add documentation on how to do this? -->
-   - Be sure to keep the branch up to date with changes made on the `master` branch!
- `gh-pages` is different from master in that it contains sharing features, analytics and other things that have no direct bearing with the game. `master` is the "pure" version of the game.
- <!-- If you want to modify the CSS, please edit the SCSS files present in `style/`: `main.scss` and others. Don't edit the `main.css`, because it's supposed to be generated.  
- In order to compile your SCSS modifications, you need to use the `sass` gem (install it by running `gem install sass` once Ruby is installed).  
- To run SASS, simply use the following command:  
- `sass --unix-newlines --watch style/main.scss`  
- SASS will automatically recompile your css when changed.
- - `Rakefile` contains some tasks that help during development. Feel free to add useful tasks if needed.-->
- - Please use 2-space indentation when editing the JavaScript. A `.jshintrc` file is present, which will help your code to follow the guidelines if you install and run `jshint`.
- - If you have not tested your modification thoroughly, Please make a Draft Pull Request. Drafts cannot be merged until marked as ready for review, so it helps designate what is work-in-progress and what is not.
 
-### Some changes might not be accepted
-We have to be conservative with the core game. This means that some modifications won't be merged, or will have to be evaluated carefully before being merged:
+### Required information
 
-- Undo/Redo Features -- This would make the game too easy.
-- Save/Load -- Would also make the game too easy.
+Please include the following details in your issue report so that we can investigate:
 
-### Changes that are welcome
- - Bug fixes
- - Compatibility improvements
- - "Under the hood" enhancements
- - Small changes that don't have an impact on the core gameplay
- - Ability to change the grid size
- - Start-up menu to change the settings before the game starts (e.g. grid size, emergency purge allowance, etc.)
- - Overall points -- The amount of points ever collected.
+- The web browser you're using.
+- If possible, provide steps to reproduce your issue.
+
+## Pull requests
+
+- No duplicate pull requests, please.
+- Please test your code to see if it works correctly. If the pull request
+  is untested or work-in-progress, please mention that.
+- Commit messages should follow this style:
+  - First line: Short summary, up to 72 characters
+  - An empty line, separating message subject and body
+  - Detailed explanatory text for the change which can include multiple paragraphs,
+    or bullet points. Maximum of 72 characters per line. (Optional)
+  - If the commit fixes an issue reported on GitHub, please add another empty
+    line, followed by a line containing `Closes #xyz`, where `#xyz` is the issue
+    to close. See <https://help.github.com/articles/closing-issues-via-commit-messages/>
+    for a more detailed description of this feature.
+  - If the commit doesn't include any changes that need CI testing (code or
+    build system changes should always be CI tested, other things not), yet another
+    empty line, followed by a line containing `[ci skip]`. This makes the CI
+    ignore that commit.
+- To make it easier for everyone, don't make a pull request pulling your fork's
+  `master` branch.
